@@ -8,6 +8,40 @@ b. Objective
   
 c. Design/ implementation(include screenshots with explanations)
 
+1. Importing the required packages/libraries. Loading the train and test data from mnist. Then the images are reshaped and data scaled. 
+![](https://github.com/irfancheemaa/LAB9/blob/main/screenshot/1.JPG)
+
+2. Sequential model is loaded and three dense layers added and test data is compiled. The model fit is applied and stored in the history variable. 
+![](https://github.com/irfancheemaa/LAB9/blob/main/screenshot/2.JPG)
+
+3. Function is created to plot the data. 
+![](https://github.com/irfancheemaa/LAB9/blob/main/screenshot/3.JPG)
+
+4. Data is plotted visually. 
+![](https://github.com/irfancheemaa/LAB9/blob/main/screenshot/4.JPG)
+
+5. One of the data point is passed in plotted to check the accuracy of the prediction. 
+![](https://github.com/irfancheemaa/LAB9/blob/main/screenshot/5.JPG)
+
+6. The process is repeated again. Loading the train and test data from mnist. Then the images are reshaped and data scaled. 
+![](https://github.com/irfancheemaa/LAB9/blob/main/screenshot/6.JPG)
+
+7. The model is created and the activation is changed to 'tanh' to see how it affects the model. 
+![](https://github.com/irfancheemaa/LAB9/blob/main/screenshot/8.JPG)
+
+8. Function is created to plot the data. 
+![](https://github.com/irfancheemaa/LAB9/blob/main/screenshot/9.JPG)
+
+9. Visual plots of the compiled data 
+![](https://github.com/irfancheemaa/LAB9/blob/main/screenshot/10.JPG)
+
+10. Using non scaled data to run the model.
+![](https://github.com/irfancheemaa/LAB9/blob/main/screenshot/11.JPG)
+
+11. Compiled data plotted.
+![](https://github.com/irfancheemaa/LAB9/blob/main/screenshot/12.JPG)
+
+
 d. Video link 
 
 e. Conclusion 
