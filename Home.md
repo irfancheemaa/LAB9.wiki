@@ -1,5 +1,9 @@
 Welcome to the LAB9 wiki!
+
+After changing the activation and adding additional layers the accuracy of the model did not change. Tanh is usually a better function to use but overall accuracy did not change to be that significant. Based on the data generated initial accuracy of the model of the 'tanh' was lower but as the model progressed the difference went away. For this model either activation is feasible to use. 
+
 a. Description about the ICP
+
 - Use image dataset on hand written digits. 
 
 b. Objective 
@@ -47,4 +51,9 @@ d. Video link
 e. Conclusion 
 
 i. What you have learned from the ICP
+
+- Learned how to image shape and scaling the data before passing into sequential model. Also, adding additional layers and changing the activation to 'tanh' to see how it affects the accuracy of the model. 
+ 
 ii. What the challenge you have faced
+
+- Figuring out why changing the shape was required before passing the data into the model. 
