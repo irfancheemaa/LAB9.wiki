@@ -48,6 +48,8 @@ c. Design/ implementation(include screenshots with explanations)
 
 d. Video link 
 
+-https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c9924e1f-35a7-44c2-9f98-acef018005f0
+
 e. Conclusion 
 
 i. What you have learned from the ICP
